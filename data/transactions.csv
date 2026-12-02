@@ -1,20 +1,43 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-02,E-470 Public Highway Authority,Parking & Tolls,Apple Card,E-470 Public Highway Authority,,-35.00,,Shared,,,,true,262080260156664609
+2026-12-02,Starbucks,Coffee Shops,Apple Card,Starbucks Coffee Company,,-35.00,,Shared,,,,true,262080260156664599
+2026-12-02,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.12,,Shared,,,,false,262080258087823442
 2026-12-02,Rocket Mortgage,Mortgage,CASHBACK DEBIT (...3359),ACH WITHDRAWAL ROCKET MORTGAGE LOAN,,-4168.11,,Shared,,,,false,262076284260558882
 2026-12-02,Discover,Water,CASHBACK DEBIT (...3359),ACH WITHDRAWAL PWSD UTILITY,,-106.79,,Shared,,,,false,262076284260558881
+2026-12-01,Circle K,Gas,Apple Card,Circle K - Convenience Store,,-74.03,,Shared,,,,false,262080260156664610
+2026-12-01,Circle K,Gas,Apple Card,Circle K - Convenience Store,,-10.77,,Shared,,,,false,262080260156664604
+2026-12-01,Ekmiveda,Shopping,Apple Card,Ekmiveda,,-44.74,,Shared,,,,true,262080260156664602
 2026-12-01,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 6079,,301.00,,Shared,,,,false,262011672041335087
 2026-12-01,ServiceMac,Mortgage,CASHBACK DEBIT (...3359),ACH WITHDRAWAL SERVICEMAC LLC PAYMENT,,-4651.14,,Shared,,,,false,261985769974377017
+2026-11-30,365 Retail Markets,Restaurants & Bars,Apple Card,365 Market L 888 432-3,,-9.44,,Shared,,,,false,262080260156664613
 2026-11-30,Kohls,Shopping,Kohl's Rewards Visa (...5896),KOHLS 0570,,-210.26,,Shared,,,,false,261987059378924009
 2026-11-30,PlayStation,Entertainment & Recreation,Unlimited Cash Rewards Visa Signature (...7473),PlayStation Network 800-3457669 CA,,-16.18,,Shared,,,,false,261915673609349880
 2026-11-30,E-470 Public Highway Authority,Parking & Tolls,Unlimited Cash Rewards Visa Signature (...7473),E 470 EXPRESS TOLLS,,-31.60,,Shared,,,,true,261915673609349879
+2026-11-29,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fuels,,-56.05,,Shared,,,,false,262080260156664614
+2026-11-29,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.68,,Shared,,,,false,262080258087823441
 2026-11-29,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010804763077232
 2026-11-29,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,0.00,,Shared,,,,false,262010804763077230
+2026-11-28,Kohl's,Shopping,Apple Card,Kohl's,,-37.79,,Shared,,,,false,262080260156664616
+2026-11-28,Kohl's,Shopping,Apple Card,Kohl's,,-68.13,,Shared,,,,false,262080260156664615
+2026-11-28,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,500.00,,Shared,,,,false,262080260156664612
+2026-11-28,Shanghai 360,Restaurants & Bars,Apple Card,Shanghai 360,,-10.54,,Shared,,,,false,262080260156664611
+2026-11-28,Express,Shopping,Apple Card,Express,,-41.93,,Shared,,,,false,262080260156664608
+2026-11-28,OshKosh B'gosh,Clothing,Apple Card,OshKosh B'gosh,,-129.44,,Shared,,,,false,262080260156664607
+2026-11-28,Honeylove,Clothing,Apple Card,Honeylove,,-201.32,,Shared,,,,false,262080260156664606
+2026-11-28,Nori Japan,Restaurants & Bars,Apple Card,Nori Japan,,-24.52,,Shared,,,,false,262080260156664605
+2026-11-28,Sephora,Shopping,Apple Card,Sephora,,-101.05,,Shared,,,,false,262080260156664603
+2026-11-28,I Scream Gelato,Restaurants & Bars,Apple Card,I Scream Gelato,,-1.75,,Shared,,,,false,262080260156664601
+2026-11-28,Bath & Body Works,Shopping,Apple Card,Bath & Body Works,,-205.76,,Shared,,,,false,262080260156664600
+2026-11-28,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.29,,Shared,,,,false,262080258087823440
+2026-11-28,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.49,,Shared,,,,false,262080258087823439
 2026-11-28,Costco,Groceries,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-33.84,,Shared,,,,false,261794601975130926
 2026-11-28,Walmart,Groceries,CASHBACK DEBIT (...3359),DEBIT PURCHASE 1127 7606&@#WALMART+ MEMBER 800-925-6278 AR US,,-102.90,,Shared,,,,false,261759916437907931
+2026-11-27,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.28,,Shared,,,,false,262080258087823438
 2026-11-27,Park Meadows,Parking & Tolls,Macy’s American Express® Card (...5974),PARK MEADOWS Littleton CO return,,58.32,,Shared,,,,false,262010804763077231
 2026-11-27,Park Meadows,Parking & Tolls,Macy’s American Express® Card (...5974),PARK MEADOWS Littleton CO purchase,,-188.23,,Shared,,,,false,262010804763077229
 2026-11-27,Chick-fil-A,Restaurants & Bars,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),CHICK-FIL-A #390 LITTLETON CO,,-12.89,,Shared,,,,false,261883758598662662
 2026-11-27,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 2481,,5500.00,,Shared,,,,false,261669210343058191
-2026-11-27,Google,Internet & Cable,Apple Card,Google,,-28.34,,Shared,,,,true,261577310892174141
+2026-11-27,Google,Internet & Cable,Apple Card,Google,,-28.34,,Shared,,,,false,261577310892174141
 2026-11-26,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-40.66,,Shared,,,,false,261487937321413514
 2026-11-26,Walmart,Groceries,Apple Card,Walmart Supercenter,,-40.22,,Shared,,,,false,261487937321413513
 2026-11-25,Costco,Groceries,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-184.39,,Shared,,,,false,261498988908751267
