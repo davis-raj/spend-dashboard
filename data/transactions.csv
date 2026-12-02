@@ -1,10 +1,17 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-02,Rocket Mortgage,Mortgage,CASHBACK DEBIT (...3359),ACH WITHDRAWAL ROCKET MORTGAGE LOAN,,-4168.11,,Shared,,,,false,262076284260558882
+2026-12-02,Discover,Water,CASHBACK DEBIT (...3359),ACH WITHDRAWAL PWSD UTILITY,,-106.79,,Shared,,,,false,262076284260558881
+2026-12-01,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 6079,,301.00,,Shared,,,,false,262011672041335087
 2026-12-01,ServiceMac,Mortgage,CASHBACK DEBIT (...3359),ACH WITHDRAWAL SERVICEMAC LLC PAYMENT,,-4651.14,,Shared,,,,false,261985769974377017
 2026-11-30,Kohls,Shopping,Kohl's Rewards Visa (...5896),KOHLS 0570,,-210.26,,Shared,,,,false,261987059378924009
+2026-11-30,PlayStation,Entertainment & Recreation,Unlimited Cash Rewards Visa Signature (...7473),PlayStation Network 800-3457669 CA,,-16.18,,Shared,,,,false,261915673609349880
 2026-11-30,E-470 Public Highway Authority,Parking & Tolls,Unlimited Cash Rewards Visa Signature (...7473),E 470 EXPRESS TOLLS,,-31.60,,Shared,,,,true,261915673609349879
-2026-11-29,PlayStation,Entertainment & Recreation,Unlimited Cash Rewards Visa Signature (...7473),PlayStation Network,,-16.18,,Shared,,,,true,261915673609349880
+2026-11-29,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010804763077232
+2026-11-29,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,0.00,,Shared,,,,false,262010804763077230
 2026-11-28,Costco,Groceries,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-33.84,,Shared,,,,false,261794601975130926
 2026-11-28,Walmart,Groceries,CASHBACK DEBIT (...3359),DEBIT PURCHASE 1127 7606&@#WALMART+ MEMBER 800-925-6278 AR US,,-102.90,,Shared,,,,false,261759916437907931
+2026-11-27,Park Meadows,Parking & Tolls,Macy’s American Express® Card (...5974),PARK MEADOWS Littleton CO return,,58.32,,Shared,,,,false,262010804763077231
+2026-11-27,Park Meadows,Parking & Tolls,Macy’s American Express® Card (...5974),PARK MEADOWS Littleton CO purchase,,-188.23,,Shared,,,,false,262010804763077229
 2026-11-27,Chick-fil-A,Restaurants & Bars,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),CHICK-FIL-A #390 LITTLETON CO,,-12.89,,Shared,,,,false,261883758598662662
 2026-11-27,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 2481,,5500.00,,Shared,,,,false,261669210343058191
 2026-11-27,Google,Internet & Cable,Apple Card,Google,,-28.34,,Shared,,,,true,261577310892174141
@@ -474,6 +481,8 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2026-08-28,"Apple Card, Cash, and Savings",Check Deposit,Apple Cash,Deposit,,0.03,,Shared,,,,false,253374717516818483
 2026-08-28,Apple,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL APPLECARD GSBANK PAYMENT,,-1000.00,,Shared,,,,false,253344929675716658
 2026-08-28,Barclaycard,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL BARCLAYCARD US CREDITCARD,,-89.00,,Shared,,,,false,253344929675716657
+2026-08-27,Best Buy - Citi Card,Financial Fees,My Best Buy® Visa® Card (...2860),INTEREST CHARGE ON PURCHASES,,0.00,,Shared,,,,false,262010039199836354
+2026-08-27,Best Buy - Citi Card,Financial Fees,My Best Buy® Visa® Card (...2860),INTEREST CHARGE ON CASH ADVANCES,,0.00,,Shared,,,,false,262010039199836353
 2026-08-27,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,100.00,,Shared,,,,false,253306727807036173
 2026-08-27,Apple,Shopping,Apple Card,Apple,,-0.99,,Shared,,,,false,253306727807036172
 2026-08-27,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,1000.00,,Shared,,,,false,253306727807036171
@@ -1033,7 +1042,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2026-05-12,Phillips Fuels,Gas,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),PHILLIPS 66 - S&S FUELS #PARKER CO,,-75.80,,Shared,,,,false,243891611958225132
 2026-05-12,Yard House,Restaurants & Bars,Apple Card,Yard House,,-52.00,,Shared,,,,false,243601948432378341
 2026-05-12,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.25,,Shared,,,,false,243601948219517398
-2026-05-12,Lowe's,Home Improvement,MyLowe's® Rewards Credit Card (...6106),Lowe's,,-92.01,,Shared,,,,false,243552863697480551
 2026-05-12,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,300.00,,Shared,,,,false,243543338587236889
 2026-05-12,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,6.21,,Shared,,,,false,243543338587236888
 2026-05-12,"Apple Card, Cash, and Savings",Restaurants & Bars,Apple Cash,Point Of Sale,,-6.21,,Shared,,,,false,243543338438339077
@@ -1162,7 +1170,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2026-04-22,Betterment,Entertainment & Recreation,Apple Card,BetterMe,,-94.85,,Shared,,,,false,241728371217116111
 2026-04-21,Lowe's Consumer Credit Card,Balance Adjustments,MyLowe's® Rewards Credit Card (...6106),MISC ADJUSTMENT,,0.66,,Shared,,,,false,243191858320615899
 2026-04-21,Bank of America,Credit Card Payment,Unlimited Cash Rewards Visa Signature (...7473),PAYMENT FROM CHK 3074 CONF#18loiea37,,64.80,,Shared,,,,false,241787104782691025
-2026-04-21,Synchrony Bank - Credit Cards,Balance Adjustments,MyLowe's® Rewards Credit Card (...6106),Misc Adjustment,,0.66,,Shared,,,,false,241741381974338441
 2026-04-21,Toyota,Auto Payment,CASHBACK DEBIT (...3359),ACH Withdrawal TOYOTA ACH RTL WEB,,-1019.19,,Shared,,,,false,241731006294895095
 2026-04-21,AMC Arapahoe Crossing 16,Entertainment & Recreation,Apple Card,AMC Theatres,,-40.11,,Shared,,,,false,241728371217116110
 2026-04-21,AMC Theatres,Entertainment & Recreation,Apple Card,AMC Theatres,,-31.08,,Shared,,,,false,241728371217116109
@@ -1629,6 +1636,8 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2026-01-31,Walmart,Groceries,Apple Card,Walmart Supercenter,,-33.37,,Shared,,,,false,234463767331056513
 2026-01-31,Sport Clips,Personal,Apple Card,Sport Clips - Co142 -,,-39.00,,Shared,,,,false,234450466073192540
 2026-01-31,Bedazzled Nails & Bar,Personal,Apple Card,Bedazzled Nails & Bar,,-158.00,,Shared,,,,false,234450466073192539
+2026-01-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010811532684109
+2026-01-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,0.00,,Shared,,,,false,262010811532684105
 2026-01-30,Sunbit,Loan Repayment,CASHBACK DEBIT (...3359),SUNBIT,,-793.05,,Shared,,,,false,234500922690480264
 2026-01-30,ATM Withdrawal,Cash & ATM,CASHBACK DEBIT (...3359),ATM Withdrawal,,-200.00,,Shared,,,,false,234379890914732316
 2026-01-30,ATM Withdrawal,Cash & ATM,CASHBACK DEBIT (...3359),ATM Withdrawal,,-200.00,,Shared,,,,false,234379890914732315
@@ -1650,6 +1659,7 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2026-01-27,ATM Withdrawal,Cash & ATM,CASHBACK DEBIT (...3359),ATM Withdrawal,,-200.00,,Shared,,,,false,234125665342302605
 2026-01-27,Transfer From Checking,Transfer,CASHBACK DEBIT (...3359),Transfer From CHECKING 6079,,1500.00,,Shared,,,,false,234041670546991849
 2026-01-27,Bank of America,Transfer,CASHBACK DEBIT (...3359),"ACH Deposit From Bank of America, NA",,1500.00,,Shared,,,,false,234041670546991848
+2026-01-26,Macy's - Citi Card,Credit Card Payment,Macy’s American Express® Card (...5974),PAYMENT - THANK YOU payment,,128.49,,Shared,,,,false,262010811532684099
 2026-01-26,Shell,Gas,Apple Card,Shell,,-58.81,,Shared,,,,false,234127482300115293
 2026-01-26,Apple Pay,Transfer,CASHBACK DEBIT (...3359),APPLE CASH SENT,,-21.48,,Shared,,,,false,234125665342302604
 2026-01-26,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-75.79,,Shared,,,,false,234033933518875341
@@ -1786,6 +1796,8 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-12-31,ParkMobile,Parking & Tolls,Apple Card,ParkMobile,,-33.00,,Shared,,,,false,231594185166661762
 2025-12-31,Freddy's Frozen Custard & Steakburgers,Restaurants & Bars,Apple Card,Freddy's 11-0010,,-11.86,,Shared,,,,false,231594185166661761
 2025-12-31,Walmart,Groceries,Apple Card,Wm Supercenter #2892,,-293.28,,Shared,,,,false,231594185166661760
+2025-12-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010811532684112
+2025-12-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,0.00,,Shared,,,,false,262010811532684100
 2025-12-30,Sunbit,Loan Repayment,CASHBACK DEBIT (...3359),SUNBIT,,-793.05,,Shared,,,,false,231673584047074244
 2025-12-30,Sky Nails & Lash,Personal,Apple Card,Sky Nails & Lash,,-210.25,,Shared,,,,false,231594185166661759
 2025-12-30,Spruce Power Payments,Gas & Electric,CASHBACK DEBIT (...3359),ACH Withdrawal Spruce Power 4 PAYMENTS,,-34.58,,Shared,,,,false,231589812721133815
@@ -1954,6 +1966,7 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-11-30,Under Armour,Clothing,Apple Card,Under Armour Castle Ro,,-45.93,,Shared,,,,false,228768544314599526
 2025-11-30,Carter's,Clothing,Apple Card,Carter's #650,,-184.85,,Shared,,,,false,228768544314599525
 2025-11-30,Le Creuset Us,Furniture & Housewares,Apple Card,Le Creuset - Us104,,-250.14,,Shared,,,,false,228768544314599524
+2025-11-29,Park Meadows,Parking & Tolls,Macy’s American Express® Card (...5974),PARK MEADOWS Littleton CO purchase,,-128.49,,Shared,,,,false,262010811532684103
 2025-11-29,Costco,Shopping,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-44.99,,Shared,,,,false,240039967011089064
 2025-11-29,Amazon,Shopping,CREDIT CARD (...6963),AMAZON MKTPL*BB3OO7MT2,,-21.27,,Shared,,,,false,228933719810353227
 2025-11-29,Deposit,Other Income,Apple Cash,Deposit,,1.59,,Shared,,,,false,228768544377514095
@@ -2511,7 +2524,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-09-03,Uber,Taxi & Ride Shares,Apple Card,UBR* Pending.Uber.Com,,-9.99,,Shared,,,,false,220832181428660893
 2025-09-02,Payment,Credit Card Payment,MyLowe's® Rewards Credit Card (...6106),AUTOMATIC PAYMENT - THANK YOU,,32.79,,Shared,,,,false,222188649010670558
 2025-09-02,Xfinity,Internet & Cable,CASHBACK DEBIT (...3359),XFINITY MOBILE,,-19.79,,Shared,,,,false,220972808776690137
-2025-09-02,Payment,Credit Card Payment,MyLowe's® Rewards Credit Card (...6106),Payment,,32.79,,Shared,,,,false,220853563254352137
 2025-09-02,ATM Withdrawal,Cash & ATM,CASHBACK DEBIT (...3359),ATM Withdrawal,,-200.00,,Shared,,,,false,220805396929423773
 2025-09-02,ATM Withdrawal,Cash & ATM,CASHBACK DEBIT (...3359),ATM Withdrawal,,-200.00,,Shared,,,,false,220805396929423772
 2025-09-02,ATM Withdrawal,Cash & ATM,CASHBACK DEBIT (...3359),ATM Withdrawal,,-100.00,,Shared,,,,false,220805396929423771
@@ -2701,9 +2713,10 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-07-31,Charter Cafe,Restaurants & Bars,Apple Card,Charter Cafe,,-13.93,,Shared,,,,false,218357548990311049
 2025-07-31,Deposit,Other Income,Apple Cash,Deposit,,0.88,,Shared,,,,false,218357544914495897
 2025-07-31,Deposit,Other Income,Apple Cash,Deposit,,0.15,,Shared,,,,false,218357544914495896
+2025-07-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010811532684108
+2025-07-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,0.00,,Shared,,,,false,262010811532684104
 2025-07-30,The Home Depot,Home Improvement,The Home Depot® Consumer Credit Card-4131 (...4131),The Home Depot,,-39.05,,Shared,,,,false,218361830490745486
 2025-07-30,No Details Available,Uncategorized,MyLowe's® Rewards Credit Card (...6106),No Details Available,,124.49,,Shared,Reviewed,2025-08-07T05:27:45Z,Davis Simpson Raj,false,218359251118565492
-2025-07-30,Payment,Credit Card Payment,Synchrony HOMETM (...6298),Payment,,348.53,,Shared,,,,false,218358415678221281
 2025-07-30,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-14.89,,Shared,,,,false,218357548990311048
 2025-07-30,Walmart,Groceries,Apple Card,Walmart Supercenter,,-88.43,,Shared,,,,false,218357548990311047
 2025-07-30,365 Retail Markets,Restaurants & Bars,Apple Card,365 Market K 888 432-3,,-5.23,,Shared,,,,false,218357548990311046
@@ -2755,7 +2768,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-07-21,Bakeries,Restaurants & Bars,Apple Card,"Garnish Fusion Bakery, Bar & Grill",,-91.22,,Shared,,,,false,218358524240440053
 2025-07-21,Conoco,Gas,Apple Card,Conoco - Bailey Self,,-12.48,,Shared,,,,false,218358524240440052
 2025-07-21,Conoco,Gas,Apple Card,Conoco,,-34.38,,Shared,,,,false,218358524240440051
-2025-07-21,Payment,Credit Card Payment,Synchrony HOMETM (...6298),Payment,,30.00,,Shared,,,,false,218358415678221282
 2025-07-21,Payment,Credit Card Payment,Unlimited Cash Rewards Visa Signature (...7473),PAYMENT - THANK YOU ,,8.30,,Shared,,,,false,218357906537949430
 2025-07-21,Deposit,Other Income,Apple Cash,Deposit,,0.76,,Shared,,,,false,218357583152916648
 2025-07-21,Deposit,Other Income,Apple Cash,Deposit,,0.55,,Shared,,,,false,218357583152916647
@@ -2944,7 +2956,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-06-29,Deposit,Other Income,Apple Cash,Deposit,,0.93,,Shared,,,,false,218357583152916609
 2025-06-28,Bawarchi Biryanis,Restaurants & Bars,Apple Card,Bawarchi Biryanis,,-92.74,,Shared,,,,false,218358524240439973
 2025-06-27,Uber Eats,Restaurants & Bars,Apple Card,Uber Eats,,-44.84,,Shared,,,,false,218358524240439972
-2025-06-27,Payment,Credit Card Payment,Synchrony HOMETM (...6298),Payment,,300.00,,Shared,,,,false,218358415678221283
 2025-06-27,Payment,Credit Card Payment,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),ONLINE ACH PAYMENT       THANK YOU,,12.99,,Shared,,,,false,218357741313829358
 2025-06-27,Apple,Credit Card Payment,CASHBACK DEBIT (...3359),ACH Withdrawal APPLECARD GSBANK PAYMENT,,-1000.00,,Shared,,,,false,218357639869344182
 2025-06-27,Deposit,Other Income,Apple Cash,Deposit,,1.10,,Shared,,,,false,218357583152916608
@@ -3059,7 +3070,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-06-11,McDonald's,Restaurants & Bars,Apple Card,Mcdonald's F6441,,-7.75,,Shared,,,,false,218358524240439922
 2025-06-11,Touchstone Imaging Cas,Medical,Apple Card,Touchstone Imaging Cas,,-40.00,,Shared,,,,false,218358524240439921
 2025-06-11,Bill Payment,Transfer,Apple Card,Bill Payment,,1000.00,,Shared,,,,false,218358524240439920
-2025-06-11,Payment,Credit Card Payment,Synchrony HOMETM (...6298),Payment,,400.00,,Shared,,,,false,218358415678221284
 2025-06-11,Kohl's,Shopping,Kohl's Rewards Visa (...5896),KOHLS 0570,,-326.03,,Shared,,,,false,218357680628541916
 2025-06-11,Phillips 66,Gas,CASHBACK DEBIT (...3359),ACH Withdrawal PHILLIPS 66 COMP PREAUTHPMT 736351 12181 SLICEROO DR           PARKER          CO,,-49.52,,Shared,,,,false,218357639869344200
 2025-06-11,Citi,Credit Card Payment,CASHBACK DEBIT (...3359),ACH Withdrawal CITI CARD ONLINE PAYMENT,,-84.28,,Shared,,,,false,218357639869344199
@@ -3135,7 +3145,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-05-31,Deposit,Other Income,Apple Cash,Deposit,,0.06,,Shared,,,,false,218357583152916561
 2025-05-30,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-6.16,,Shared,,,,false,218358524240439887
 2025-05-30,Chipotle,Restaurants & Bars,Apple Card,Chipotle Mexican Grill,,-13.07,,Shared,,,,false,218358524240439886
-2025-05-30,Payment,Credit Card Payment,Synchrony HOMETM (...6298),Payment,,200.00,,Shared,,,,false,218358415678221285
 2025-05-30,The Home Depot,Home Improvement,Davis (...7704),THE HOME DEPOT #1516,,-24.81,,Shared,,,,false,218357678875322738
 2025-05-30,Transfer From Checking,Transfer,CASHBACK DEBIT (...3359),Transfer From CHECKING 6079,,2700.00,,Shared,,,,false,218357639869344219
 2025-05-30,Deposit,Other Income,Apple Cash,Deposit,,0.07,,Shared,,,,false,218357583152916560
@@ -3166,7 +3175,6 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-05-22,Synchrony Bank,Credit Card Payment,CASHBACK DEBIT (...3359),ACH Withdrawal SYNCHRONY BANK PAYMENT,,-47.00,,Shared,,,,false,218357639869344225
 2025-05-21,CVS,Shopping,Apple Card,Cvs/pharmacy #10785,,-32.13,,Shared,,,,false,218358524240439874
 2025-05-21,Uber Eats,Restaurants & Bars,Apple Card,Uber Eats,,-57.99,,Shared,,,,false,218358524240439873
-2025-05-21,Payment,Credit Card Payment,Synchrony HOMETM (...6298),Payment,,47.00,,Shared,,,,false,218358415678221286
 2025-05-21,Transfer From Checking,Transfer,CASHBACK DEBIT (...3359),Transfer From CHECKING 6079,,3000.00,,Shared,,,,false,218357639869344229
 2025-05-21,Toyota,Auto Payment,CASHBACK DEBIT (...3359),ACH Withdrawal TOYOTA ACH RTL 05192025,,-1019.19,,Shared,,,,false,218357639869344228
 2025-05-20,Posc Highlands Ranch,Shopping,Apple Card,Posc-highlands Ranch,,-300.00,,Shared,,,,false,218358524240439872
@@ -3623,6 +3631,8 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-01-31,Southeast Christ Facts,Charity,CASHBACK DEBIT (...3359),ACH Withdrawal Southeast Christ FACTS,,-8.00,,Shared,,,,false,218357639869344490
 2025-01-31,Flagstar Bank,Loan Repayment,CASHBACK DEBIT (...3359),ACH Withdrawal FLAGSTAR BANK NA LOAN PYMT,,-3896.13,,Shared,,,,false,218357639869344489
 2025-01-31,Transfer,Transfer,Apple Cash,Transfer,,-30.00,,Shared,,,,false,218357583152916525
+2025-01-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,0.00,,Shared,,,,false,262010811532684111
+2025-01-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010811532684098
 2025-01-30,Adobe,Office Supplies & Expenses,Unlimited Cash Rewards Visa Signature (...7473),PP*ADOBE INC 402-935-7733 CA ,,-51.96,,Shared,,,,false,218357942016518993
 2025-01-30,Bank of America,Transfer,CASHBACK DEBIT (...3359),"ACH Deposit From Bank of America, NA",,3000.00,,Shared,,,,false,218357639869344494
 2025-01-29,Adobe,Office Supplies & Expenses,Unlimited Cash Rewards Visa Signature (...7473),PP*ADOBE INC ADOBE 402-935-7733 CA ,,-12.99,,Shared,,,,false,218357942016518994
@@ -3735,6 +3745,7 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2025-01-05,Xfinity,Phone,CASHBACK DEBIT (...3359),XFINITY MOBILE,,-39.79,,Shared,,,,false,218357639869344538
 2025-01-05,Transfer From Checking,Transfer,CASHBACK DEBIT (...3359),Transfer From CHECKING 6079,,3500.00,,Shared,,,,false,218357639869344537
 2025-01-03,Walmart,Shopping,CASHBACK DEBIT (...3359),WM SUPERCENTER,,-347.85,,Shared,,,,false,218357639869344540
+2025-01-02,Macy's - Citi Card,Credit Card Payment,Macy’s American Express® Card (...5974),PAYMENT - THANK YOU payment,,3.55,,Shared,,,,false,262010811532684102
 2025-01-02,Konark Grocers,Groceries,Unlimited Cash Rewards Visa Signature (...7473),KONARK GROCERS PARKER CO ,,-30.55,,Shared,,,,false,218357942016518998
 2025-01-02,E-470 Public Highway Authority,Parking & Tolls,Unlimited Cash Rewards Visa Signature (...7473),E 470 EXPRESS TOLLS 303-5373470 CO ,,-23.15,,Shared,,,,false,218357942016518997
 2025-01-02,Desi Mandi,Groceries,CASHBACK DEBIT (...3359),NNT DESI MANDI,,-33.36,,Shared,,,,false,218357639869344544
@@ -3753,6 +3764,8 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2024-12-31,Mariasmexicanre,Restaurants & Bars,CASHBACK DEBIT (...3359),MARIASMEXICANRE,,-19.13,,Shared,,,,false,218357639869344548
 2024-12-31,Flagstar Bank,Loan Repayment,CASHBACK DEBIT (...3359),ACH Withdrawal FLAGSTAR BANK NA LOAN PYMT,,-3896.13,,Shared,,,,false,218357639869344547
 2024-12-31,Deposit,Other Income,Apple Cash,Deposit,,0.42,,Shared,,,,false,218357583152916500
+2024-12-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010811532684106
+2024-12-30,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Purchases interest charged,,-3.55,,Shared,,,,false,262010811532684101
 2024-12-30,Little Monkey Biznes,Entertainment & Recreation,Blue Cash Everyday® (...1008),LITTLE MONKEY BIZNESParker CO,,-45.00,,Shared,,,,false,218393023578876283
 2024-12-30,Little Monkey Biznes,Entertainment & Recreation,Blue Cash Everyday® (...1008),LITTLE MONKEY BIZNESParker CO,,-2.97,,Shared,,,,false,218393023578876282
 2024-12-30,Adobe,Office Supplies & Expenses,Unlimited Cash Rewards Visa Signature (...7473),PP*ADOBE INC ADOBE 402-935-7733 CA ,,-12.99,,Shared,,,,false,218357942016518999
@@ -3845,6 +3858,7 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2024-12-11,Cherryvillageas,Restaurants & Bars,CASHBACK DEBIT (...3359),CHERRYVILLAGEAS,,-48.05,,Shared,,,,false,218357639869344613
 2024-12-11,365 Retail Markets,Groceries,CASHBACK DEBIT (...3359),365 MARKET K 88,,-2.15,,Shared,,,,false,218357639869344612
 2024-12-11,Payment,Credit Card Payment,CREDIT CARD (...0216),Payment Thank You-Mobile,,100.00,,Shared,,,,false,218357527786007330
+2024-12-10,Macy's - Citi Card,Credit Card Payment,Macy’s American Express® Card (...5974),PAYMENT - THANK YOU payment,,198.23,,Shared,,,,false,262010811532684110
 2024-12-10,Payment,Credit Card Payment,Blue Cash Everyday® (...1008),MOBILE PAYMENT - THANK YOU,,72.78,,Shared,,,,false,218393023578876286
 2024-12-10,Bill Payment,Transfer,Apple Card,Bill Payment,,305.60,,Shared,,,,false,218358524240439787
 2024-12-10,Charter Cafe,Restaurants & Bars,Apple Card,Charter Cafe,,-13.93,,Shared,,,,false,218358524240439786
@@ -3868,6 +3882,7 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2024-12-08,365 Retail Markets,Groceries,CASHBACK DEBIT (...3359),365 MARKET K 88,,-3.97,,Shared,,,,false,218357639869344623
 2024-12-08,Deposit,Other Income,Apple Cash,Deposit,,0.20,,Shared,,,,false,218357583152916490
 2024-12-07,Apple,Shopping,Apple Card,Apple,,-7.34,,Shared,,,,false,218358524240439785
+2024-12-06,Macy's - Citi Card,Credit Card Payment,Macy’s American Express® Card (...5974),PAYMENT - THANK YOU payment,,300.00,,Shared,,,,false,262010811532684107
 2024-12-06,Chartercafe,Restaurants & Bars,Apple Card,Chartercafe,,-10.18,,Shared,,,,false,218358524240439784
 2024-12-05,Xfinity,Phone,CASHBACK DEBIT (...3359),XFINITY MOBILE,,-65.83,,Shared,,,,false,218357639869344633
 2024-12-05,Target,Shopping,CASHBACK DEBIT (...3359),TARGET STORE T-,,-2.59,,Shared,,,,false,218357639869344632
