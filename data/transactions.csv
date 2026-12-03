@@ -1,18 +1,23 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
-2026-12-02,E-470 Public Highway Authority,Parking & Tolls,Apple Card,E-470 Public Highway Authority,,-35.00,,Shared,,,,true,262080260156664609
-2026-12-02,Starbucks,Coffee Shops,Apple Card,Starbucks Coffee Company,,-35.00,,Shared,,,,true,262080260156664599
+2026-12-03,Uber,Taxi & Ride Shares,Apple Card,Uber   *one Membership,,-9.99,,Shared,,,,true,262120868074204091
+2026-12-02,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.35,,Shared,,,,false,262120867641142184
+2026-12-02,E-470 Public Highway Authority,Parking & Tolls,Apple Card,E-470 Public Highway Authority,,-35.00,,Shared,,,,false,262080260156664609
+2026-12-02,Starbucks,Coffee Shops,Apple Card,Starbucks Coffee Company,,-35.00,,Shared,,,,false,262080260156664599
 2026-12-02,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.12,,Shared,,,,false,262080258087823442
 2026-12-02,Rocket Mortgage,Mortgage,CASHBACK DEBIT (...3359),ACH WITHDRAWAL ROCKET MORTGAGE LOAN,,-4168.11,,Shared,,,,false,262076284260558882
 2026-12-02,Discover,Water,CASHBACK DEBIT (...3359),ACH WITHDRAWAL PWSD UTILITY,,-106.79,,Shared,,,,false,262076284260558881
+2026-12-01,Apple,Shopping,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),APPLE.COM/BILL 866-712-7753 CA,,-2.99,,Shared,,,,false,262136413601376796
 2026-12-01,Circle K,Gas,Apple Card,Circle K - Convenience Store,,-74.03,,Shared,,,,false,262080260156664610
 2026-12-01,Circle K,Gas,Apple Card,Circle K - Convenience Store,,-10.77,,Shared,,,,false,262080260156664604
-2026-12-01,Ekmiveda,Shopping,Apple Card,Ekmiveda,,-44.74,,Shared,,,,true,262080260156664602
+2026-12-01,Ekmiveda,Shopping,Apple Card,Ekmiveda,,-44.74,,Shared,,,,false,262080260156664602
 2026-12-01,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 6079,,301.00,,Shared,,,,false,262011672041335087
 2026-12-01,ServiceMac,Mortgage,CASHBACK DEBIT (...3359),ACH WITHDRAWAL SERVICEMAC LLC PAYMENT,,-4651.14,,Shared,,,,false,261985769974377017
+2026-11-30,The Home Depot,Home Improvement,The Home Depot® Consumer Credit Card-4131 (...4131),The Home Depot,,-84.99,,Shared,,,,false,262111996769970864
+2026-11-30,The Home Depot,Home Improvement,The Home Depot® Consumer Credit Card-4131 (...4131),The Home Depot,,-17.25,,Shared,,,,false,262111996769970863
 2026-11-30,365 Retail Markets,Restaurants & Bars,Apple Card,365 Market L 888 432-3,,-9.44,,Shared,,,,false,262080260156664613
 2026-11-30,Kohls,Shopping,Kohl's Rewards Visa (...5896),KOHLS 0570,,-210.26,,Shared,,,,false,261987059378924009
 2026-11-30,PlayStation,Entertainment & Recreation,Unlimited Cash Rewards Visa Signature (...7473),PlayStation Network 800-3457669 CA,,-16.18,,Shared,,,,false,261915673609349880
-2026-11-30,E-470 Public Highway Authority,Parking & Tolls,Unlimited Cash Rewards Visa Signature (...7473),E 470 EXPRESS TOLLS,,-31.60,,Shared,,,,true,261915673609349879
+2026-11-30,E-470 Public Highway Authority,Parking & Tolls,Unlimited Cash Rewards Visa Signature (...7473),E 470 EXPRESS TOLLS 303-5373470 CO,,-31.60,,Shared,,,,false,261915673609349879
 2026-11-29,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fuels,,-56.05,,Shared,,,,false,262080260156664614
 2026-11-29,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.68,,Shared,,,,false,262080258087823441
 2026-11-29,Macy's - Citi Card,Financial Fees,Macy’s American Express® Card (...5974),Interest Charge on Cash Advances interest charged,,0.00,,Shared,,,,false,262010804763077232
