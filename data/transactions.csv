@@ -1,5 +1,8 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
-2026-12-03,Uber,Taxi & Ride Shares,Apple Card,Uber   *one Membership,,-9.99,,Shared,,,,true,262120868074204091
+2026-12-03,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 6079,,3750.00,,Shared,,,,false,262166407578888603
+2026-12-03,DCSD Nutrition,Groceries,CASHBACK DEBIT (...3359),ACH WITHDRAWAL DCSD NUTRITION O PURCHASE,,-50.00,,Shared,,,,false,262166407578888602
+2026-12-03,Shein,Clothing,Apple Card,SHEIN,,-244.67,,Shared,,,,true,262166306540202847
+2026-12-03,Uber,Taxi & Ride Shares,Apple Card,Uber   *one Membership,,-9.99,,Shared,,,,false,262120868074204091
 2026-12-02,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.35,,Shared,,,,false,262120867641142184
 2026-12-02,E-470 Public Highway Authority,Parking & Tolls,Apple Card,E-470 Public Highway Authority,,-35.00,,Shared,,,,false,262080260156664609
 2026-12-02,Starbucks,Coffee Shops,Apple Card,Starbucks Coffee Company,,-35.00,,Shared,,,,false,262080260156664599
