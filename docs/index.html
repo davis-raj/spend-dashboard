@@ -39,6 +39,11 @@ tr:hover td { background: #f8f9ff; }
 .month-btn { padding: 4px 10px; border-radius: 6px; border: 1px solid #ddd; background: #f8f9fa; font-size: 12px; cursor: pointer; font-weight: 500; transition: all 0.15s; }
 .month-btn:hover { background: #e8f4fd; border-color: #2980b9; }
 .month-btn.active { background: #2980b9; color: white; border-color: #2980b9; }
+.stale-banner { border-radius: 12px; padding: 14px 18px; margin-bottom: 20px; font-size: 14px; line-height: 1.5; border-left: 6px solid; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.stale-banner[hidden] { display: none; }
+.stale-banner.amber { background: #fff4e0; color: #6b3d00; border-color: #e67e22; }
+.stale-banner.red { background: #fdecea; color: #7f1a12; border-color: #e74c3c; }
+.stale-banner code { background: rgba(0,0,0,0.08); padding: 1px 5px; border-radius: 4px; font-size: 13px; }
 </style>
 </head>
 <body>
@@ -46,6 +51,7 @@ tr:hover td { background: #f8f9ff; }
 <h1>💰 The Davis Family - Spend Dashboard</h1>
 <p id="lastSynced" style="font-size:13px;margin-top:6px;"></p>
 </div>
+<div id="staleBanner" class="stale-banner" role="alert" hidden></div>
 <div id="loading">Loading data...</div>
 <div id="app" style="display:none;">
 <div class="stats-row" id="stats-row"></div>
@@ -97,9 +103,21 @@ fetch('data.json').then(r => r.json()).then(DATA => {
       }
     }
 
+    // Stale-data banner: shown when the sync is over 24h old or unknown.
+    // amber = 24-72h, red = over 72h or unknown. Hidden otherwise.
+    const banner = document.getElementById('staleBanner');
+    const fix = ' The Monarch login may have expired. Run <code>python3 monarch_download.py --headful</code> on the Mac to sign in again.';
+    function showBanner(level, html) {
+      if (!banner) return;
+      banner.className = 'stale-banner ' + level;
+      banner.innerHTML = html + fix;
+      banner.hidden = false;
+    }
+
     // --- Primary: last Monarch sync time (ISO UTC datetime -> viewer local) ---
     const sync = DATA.lastSyncedAt ? new Date(DATA.lastSyncedAt) : null;
     if (!sync || isNaN(sync)) {
+      showBanner('red', '<strong>Warning: the last sync time is unknown.</strong> The data may be out of date.');
       // Unknown sync time: treat as stale (red) and still show the txn date if any.
       el.innerHTML = `🔄 Last synced: <strong>unknown</strong>${txnPart}`;
       el.style.color = '#e74c3c';
@@ -120,6 +138,12 @@ fetch('data.json').then(r => r.json()).then(DATA => {
 
     // Color is driven by SYNC age: green <24h, amber 24–48h, red older.
     const color = hours < 24 ? '#27ae60' : hours < 48 ? '#e67e22' : '#e74c3c';
+
+    if (hours > 24) {
+      const age = hours < 48 ? Math.round(hours) + ' hours' : Math.round(hours / 24) + ' days';
+      showBanner(hours > 72 ? 'red' : 'amber',
+        `<strong>Data is ${age} old: last synced ${absSync}.</strong>`);
+    }
 
     el.innerHTML = `🔄 Last synced: <strong>${rel}</strong> <span style="color:#888">(${absSync})</span>${txnPart}`;
     el.style.color = color;
