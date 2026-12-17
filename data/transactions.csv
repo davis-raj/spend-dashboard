@@ -1,4 +1,5 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-17,Bank of America,Transfer,CASHBACK DEBIT (...3359),"ACH DEPOSIT FROM BANK OF AMERICA, NA",,1700.00,,Shared,,,,false,263391694097459904
 2026-12-16,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,1255.95,,Shared,,,,false,263276028539414724
 2026-12-15,Maverik,Gas,Apple Card,Maverik,,-38.24,,Shared,,,,true,263276028539414726
 2026-12-15,King Soopers,Groceries,Apple Card,King Soopers,,-27.84,,Shared,,,,true,263276028539414725
