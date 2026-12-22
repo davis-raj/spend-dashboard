@@ -1,19 +1,37 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-22,Toyota,Auto Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL TOYOTA ACH RTL WEB,,-1019.19,,Shared,,,,false,263888521184913498
+2026-12-21,Shein,Clothing,Apple Card,SHEIN,,-225.26,,Shared,,,,false,263889103394154835
+2026-12-21,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fu,,-50.33,,Shared,,,,true,263889103394154834
 2026-12-21,Chase,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL CHASE CREDIT CRD EPAY,,-1695.67,,Shared,,,,false,263798045274516239
+2026-12-19,Walgreens,Shopping,Apple Card,Walgreens,,-9.17,,Shared,,,,false,263889103394154837
+2026-12-19,Uber Eats,Restaurants & Bars,Apple Card,Uber Eats,,-87.62,,Shared,,,,false,263889103394154836
+2026-12-18,Sport Clips,Personal,Apple Card,Sport Clips,,-24.00,,Shared,,,,false,263889103394154840
+2026-12-18,Rhino Market & Deli,Groceries,Apple Card,Rhino Market & Deli,,-1.35,,Shared,,,,false,263889103394154838
+2026-12-18,Apple,Electronics,Apple Card,Apple,,-12.89,,Shared,,,,false,263889103394154832
+2026-12-18,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.24,,Shared,,,,false,263889097232722901
+2026-12-18,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.58,,Shared,,,,false,263889097232722898
+2026-12-17,Apple,Electronics,Apple Card,Apple,,-2.04,,Shared,,,,false,263889103394154843
+2026-12-17,ExxonMobil,Gas,Apple Card,ExxonMobil,,-52.54,,Shared,,,,false,263889103394154842
+2026-12-17,Apple,Electronics,Apple Card,Apple,,-9.99,,Shared,,,,false,263889103394154833
+2026-12-17,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.47,,Shared,,,,false,263889097232722902
+2026-12-17,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.47,,Shared,,,,false,263889097232722900
 2026-12-17,Noodles & Company,Restaurants & Bars,Unlimited Cash Rewards Visa Signature (...7473),NOODLES AND COMPANY ORDER.NOODLESCO,,-7.94,,Shared,,,,false,263494508496792556
 2026-12-17,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 6079,,4002.00,,Shared,,,,false,263482159041850290
 2026-12-17,Bank of America,Transfer,CASHBACK DEBIT (...3359),"ACH DEPOSIT FROM BANK OF AMERICA, NA",,1700.00,,Shared,,,,false,263391694097459904
+2026-12-16,Snap! Raise,Charity,Apple Card,Snap! Raise,,-52.00,,Shared,,,,false,263889103394154841
+2026-12-16,Rhino Market & Deli,Groceries,Apple Card,Rhino Market & Deli,,-1.35,,Shared,,,,false,263889103394154839
+2026-12-16,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.28,,Shared,,,,false,263889097232722899
 2026-12-16,Home Depot Credit Card - Personal Credit Card,Financial Fees,The Home Depot® Consumer Credit Card-4131 (...4131),Interest Charge,,0.00,,Shared,,,,false,263473641486264686
 2026-12-16,Home Depot Credit Card - Personal Credit Card,Financial Fees,The Home Depot® Consumer Credit Card-4131 (...4131),Interest Charge,,0.00,,Shared,,,,false,263473641486264685
 2026-12-16,"Apple Card, Cash, and Savings",Credit Card Payment,Apple Card,Bill Payment,,1255.95,,Shared,,,,false,263276028539414724
 2026-12-15,Capital One,Credit Card Payment,Davis (...7704),CAPITAL ONE MOBILE PYMT,,42.39,,Shared,,,,false,263453856285305388
-2026-12-15,Maverik,Gas,Apple Card,Maverik,,-38.24,,Shared,,,,true,263276028539414726
-2026-12-15,King Soopers,Groceries,Apple Card,King Soopers,,-27.84,,Shared,,,,true,263276028539414725
+2026-12-15,Maverik,Gas,Apple Card,Maverik,,-38.24,,Shared,,,,false,263276028539414726
+2026-12-15,King Soopers,Groceries,Apple Card,King Soopers,,-27.84,,Shared,,,,false,263276028539414725
 2026-12-15,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.96,,Shared,,,,false,263258382676765379
-2026-12-15,Costco,Groceries,Apple Card,Costco Wholesale,,-47.24,,Shared,,,,true,263230690263804818
-2026-12-15,Walmart,Groceries,Apple Card,Walmart200015877937337,,-48.27,,Shared,,,,true,263230690263804817
+2026-12-15,Costco,Groceries,Apple Card,Costco Wholesale,,-47.24,,Shared,,,,false,263230690263804818
+2026-12-15,Walmart,Groceries,Apple Card,Walmart200015877937337,,-46.65,,Shared,,,,false,263230690263804817
 2026-12-14,E-470 Public Highway Authority,Parking & Tolls,Apple Card,E-470 Public Highway Authority,,-96.00,,Shared,,,,false,263176382634764330
-2026-12-14,365 Retail Markets,Restaurants & Bars,Apple Card,365 Market L 888 432-3,,-9.98,,Shared,,,,true,263176382634764329
+2026-12-14,365 Retail Markets,Restaurants & Bars,Apple Card,365 Market L 888 432-3,,-9.98,,Shared,,,,false,263176382634764329
 2026-12-14,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.03,,Shared,,,,false,263176381470845770
 2026-12-14,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.34,,Shared,,,,false,263176381470845769
 2026-12-14,Real Property Management,Business Income,CASHBACK DEBIT (...3359),ACH DEPOSIT SIGONFILE FROM REAL PROPERTY MA,,2695.50,,Shared,,,,false,263165222590065536
