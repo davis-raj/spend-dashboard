@@ -1,13 +1,17 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-23,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 2481,,5000.00,,Shared,,,,false,263978960574457917
+2026-12-23,Circle K,Cash & ATM,CASHBACK DEBIT (...3359),ATM W/D 1223 113218 7606&@#CIRCLE K #27-K0 PARKER CO US,,-100.00,,Shared,,,,false,263978960574457916
+2026-12-23,Circle K,Cash & ATM,CASHBACK DEBIT (...3359),ATM W/D 1223 113127 7606&@#CIRCLE K #27-K0 PARKER CO US,,-300.00,,Shared,,,,false,263978960574457915
+2026-12-23,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.01,,Shared,,,,false,263978025943018191
 2026-12-23,Costco,Groceries,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-8.40,,Shared,,,,true,263950459126393378
 2026-12-23,Costco,Shopping,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-634.90,,Shared,,,,true,263950459126393377
-2026-12-23,Walmart,Shopping,Apple Card,Walmart Supercenter,,-160.30,,Shared,,,,true,263935385502460027
+2026-12-23,Walmart,Shopping,Apple Card,Walmart Supercenter,,-160.30,,Shared,,,,false,263935385502460027
 2026-12-22,Wells Fargo,Credit Card Payment,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),ONLINE ACH PAYMENT THANK YOU,,10.56,,Shared,,,,false,263953061585070990
 2026-12-22,Bank of America,Credit Card Payment,Unlimited Cash Rewards Visa Signature (...7473),PAYMENT FROM CHK 3074 CONF#vw3lv5gdx,,55.72,,Shared,,,,false,263946753113827858
 2026-12-22,The Home Depot,Home Improvement,The Home Depot® Consumer Credit Card-4131 (...4131),The Home Depot,,-53.91,,Shared,,,,true,263925459925313782
 2026-12-22,Toyota,Auto Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL TOYOTA ACH RTL WEB,,-1019.19,,Shared,,,,false,263888521184913498
 2026-12-21,Shein,Clothing,Apple Card,SHEIN,,-225.26,,Shared,,,,false,263889103394154835
-2026-12-21,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fu,,-50.33,,Shared,,,,true,263889103394154834
+2026-12-21,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fuels,,-50.33,,Shared,,,,false,263889103394154834
 2026-12-21,Chase,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL CHASE CREDIT CRD EPAY,,-1695.67,,Shared,,,,false,263798045274516239
 2026-12-19,HCA Healthcare,Medical,CREDIT CARD (...0216),HCA LOCAL HOSPITAL VISIT,,-15.00,,Shared,,,,false,263951510841830213
 2026-12-19,Walgreens,Shopping,Apple Card,Walgreens,,-9.17,,Shared,,,,false,263889103394154837
