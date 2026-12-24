@@ -1,15 +1,18 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
-2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-63.70,,Shared,,,,true,264025469158402257
-2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-78.46,,Shared,,,,true,264025469158402256
-2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-50.20,,Shared,,,,true,264025469158402255
-2026-12-24,It's Your Move,Shopping,Apple Card,It's Your Move,,-88.65,,Shared,,,,true,264014143339079743
-2026-12-24,Fuego,Shopping,Apple Card,Fuego - Fg3856,,-70.38,,Shared,,,,true,264014143339079742
-2026-12-24,Google,Electronics,Apple Card,Google Store,,-10.00,,Shared,,,,true,264014143339079741
-2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-268.75,,Shared,,,,true,264014143339079740
-2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-437.53,,Shared,,,,true,264014143339079738
+2026-12-24,Comcast,Internet & Cable,CASHBACK DEBIT (...3359),ACH WITHDRAWAL COMCAST-XFINITY CABLE SVCS,,-50.59,,Shared,,,,false,264069362264550389
+2026-12-24,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.10,,Shared,,,,false,264068719265163591
+2026-12-24,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,4.38,,Shared,,,,false,264068719265163590
+2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-63.70,,Shared,,,,false,264025469158402257
+2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-78.46,,Shared,,,,false,264025469158402256
+2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-50.20,,Shared,,,,false,264025469158402255
+2026-12-24,It's Your Move,Shopping,Apple Card,It's Your Move,,-88.65,,Shared,,,,false,264014143339079743
+2026-12-24,Fuego,Shopping,Apple Card,Fuego - Fg3856,,-70.38,,Shared,,,,false,264014143339079742
+2026-12-24,Google,Electronics,Apple Card,Google Store,,-10.00,,Shared,,,,false,264014143339079741
+2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-268.75,,Shared,,,,false,264014143339079740
+2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-437.53,,Shared,,,,false,264014143339079738
 2026-12-24,JCPenney,Shopping,Apple Card,JCPenney,,-41.12,,Shared,,,,true,264014143339079736
 2026-12-23,Hobby Lobby,Shopping,Apple Card,Hobby Lobby,,-175.11,,Shared,,,,true,264014143339079739
-2026-12-23,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-21.29,,Shared,,,,true,264014143339079737
+2026-12-23,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-21.29,,Shared,,,,false,264014143339079737
 2026-12-23,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,3.21,,Shared,,,,false,264014136491878760
 2026-12-23,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 2481,,5000.00,,Shared,,,,false,263978960574457917
 2026-12-23,Circle K,Cash & ATM,CASHBACK DEBIT (...3359),ATM W/D 1223 113218 7606&@#CIRCLE K #27-K0 PARKER CO US,,-100.00,,Shared,,,,false,263978960574457916
