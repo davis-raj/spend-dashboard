@@ -1,12 +1,24 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-63.70,,Shared,,,,true,264025469158402257
+2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-78.46,,Shared,,,,true,264025469158402256
+2026-12-24,Kohl's,Shopping,Apple Card,Kohl's,,-50.20,,Shared,,,,true,264025469158402255
+2026-12-24,It's Your Move,Shopping,Apple Card,It's Your Move,,-88.65,,Shared,,,,true,264014143339079743
+2026-12-24,Fuego,Shopping,Apple Card,Fuego - Fg3856,,-70.38,,Shared,,,,true,264014143339079742
+2026-12-24,Google,Electronics,Apple Card,Google Store,,-10.00,,Shared,,,,true,264014143339079741
+2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-268.75,,Shared,,,,true,264014143339079740
+2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-437.53,,Shared,,,,true,264014143339079738
+2026-12-24,JCPenney,Shopping,Apple Card,JCPenney,,-41.12,,Shared,,,,true,264014143339079736
+2026-12-23,Hobby Lobby,Shopping,Apple Card,Hobby Lobby,,-175.11,,Shared,,,,true,264014143339079739
+2026-12-23,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-21.29,,Shared,,,,true,264014143339079737
+2026-12-23,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,3.21,,Shared,,,,false,264014136491878760
 2026-12-23,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 2481,,5000.00,,Shared,,,,false,263978960574457917
 2026-12-23,Circle K,Cash & ATM,CASHBACK DEBIT (...3359),ATM W/D 1223 113218 7606&@#CIRCLE K #27-K0 PARKER CO US,,-100.00,,Shared,,,,false,263978960574457916
 2026-12-23,Circle K,Cash & ATM,CASHBACK DEBIT (...3359),ATM W/D 1223 113127 7606&@#CIRCLE K #27-K0 PARKER CO US,,-300.00,,Shared,,,,false,263978960574457915
 2026-12-23,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.01,,Shared,,,,false,263978025943018191
-2026-12-23,Costco,Groceries,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-8.40,,Shared,,,,true,263950459126393378
-2026-12-23,Costco,Shopping,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-634.90,,Shared,,,,true,263950459126393377
 2026-12-23,Walmart,Shopping,Apple Card,Walmart Supercenter,,-160.30,,Shared,,,,false,263935385502460027
 2026-12-22,Wells Fargo,Credit Card Payment,WELLS FARGO CASH WISE VISA SIGNATURE CARD (...5802),ONLINE ACH PAYMENT THANK YOU,,10.56,,Shared,,,,false,263953061585070990
+2026-12-22,Costco,Groceries,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-8.40,,Shared,,,,false,263950459126393378
+2026-12-22,Costco,Shopping,Costco Anywhere Visa® Card by Citi-2742 (...2742),Costco,,-634.90,,Shared,,,,false,263950459126393377
 2026-12-22,Bank of America,Credit Card Payment,Unlimited Cash Rewards Visa Signature (...7473),PAYMENT FROM CHK 3074 CONF#vw3lv5gdx,,55.72,,Shared,,,,false,263946753113827858
 2026-12-22,The Home Depot,Home Improvement,The Home Depot® Consumer Credit Card-4131 (...4131),The Home Depot,,-53.91,,Shared,,,,true,263925459925313782
 2026-12-22,Toyota,Auto Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL TOYOTA ACH RTL WEB,,-1019.19,,Shared,,,,false,263888521184913498
