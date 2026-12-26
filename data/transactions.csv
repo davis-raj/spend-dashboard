@@ -1,9 +1,14 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
-2026-12-24,Coach,Shopping,CREDIT CARD (...0216),COACH 3850,,-408.73,,Shared,,,,true,264134028814690910
-2026-12-24,Bawarchi Biryanis,Restaurants & Bars,Apple Card,Bawarchi Biryanis,,-128.00,,Shared,,,,true,264104364011399230
-2026-12-24,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-74.03,,Shared,,,,true,264104364011399229
-2026-12-24,Desi Mandi,Groceries,Apple Card,Desi Mandi,,-36.32,,Shared,,,,true,264104364011399228
-2026-12-24,Walmart,Shopping,Apple Card,Walmart Supercenter,,-83.75,,Shared,,,,true,264104364011399227
+2026-12-26,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.28,,Shared,,,,false,264210542469032217
+2026-12-25,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.74,,Shared,,,,false,264210542469032220
+2026-12-25,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.75,,Shared,,,,false,264210542469032219
+2026-12-25,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.84,,Shared,,,,false,264210542469032218
+2026-12-25,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.36,,Shared,,,,false,264210542469032216
+2026-12-24,Coach,Shopping,CREDIT CARD (...0216),COACH 3850,,-408.73,,Shared,,,,false,264134028814690910
+2026-12-24,Bawarchi Biryanis,Restaurants & Bars,Apple Card,Bawarchi Biryanis,,-128.00,,Shared,,,,false,264104364011399230
+2026-12-24,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-74.03,,Shared,,,,false,264104364011399229
+2026-12-24,Desi Mandi,Groceries,Apple Card,Desi Mandi,,-36.32,,Shared,,,,false,264104364011399228
+2026-12-24,Walmart,Shopping,Apple Card,Walmart Supercenter,,-83.75,,Shared,,,,false,264104364011399227
 2026-12-24,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.21,,Shared,,,,false,264104359647226139
 2026-12-24,Comcast,Internet & Cable,CASHBACK DEBIT (...3359),ACH WITHDRAWAL COMCAST-XFINITY CABLE SVCS,,-50.59,,Shared,,,,false,264069362264550389
 2026-12-24,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.10,,Shared,,,,false,264068719265163591
@@ -18,8 +23,8 @@ Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Review
 2026-12-24,Dillard's,Shopping,Apple Card,Dillard's,,-437.53,,Shared,,,,false,264014143339079738
 2026-12-24,JCPenney,Shopping,Apple Card,JCPenney,,-41.12,,Shared,,,,false,264014143339079736
 2026-12-23,Amazon,Shopping,CREDIT CARD (...6963),Amazon.com*ST3UB9OI1,,-6.76,,Shared,,,,false,264134033090784084
-2026-12-23,Amazon,Shopping,CREDIT CARD (...6963),AMAZON MKTPLACE PMTS,,-20.24,,Shared,,,,true,264134033090784083
-2026-12-23,Hobby Lobby,Shopping,Apple Card,Hobby Lobby,,-175.11,,Shared,,,,true,264014143339079739
+2026-12-23,Amazon,Shopping,CREDIT CARD (...6963),AMAZON MKTPL*ST2MD1LP1,,-20.24,,Shared,,,,false,264134033090784083
+2026-12-23,Hobby Lobby,Shopping,Apple Card,Hobby Lobby,,-175.11,,Shared,,,,false,264014143339079739
 2026-12-23,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-21.29,,Shared,,,,false,264014143339079737
 2026-12-23,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,3.21,,Shared,,,,false,264014136491878760
 2026-12-23,Discover,Transfer,CASHBACK DEBIT (...3359),TRANSFER FROM CHECKING 2481,,5000.00,,Shared,,,,false,263978960574457917
