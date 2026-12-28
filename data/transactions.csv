@@ -1,4 +1,6 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
+2026-12-28,King Soopers,Groceries,CASHBACK DEBIT (...3359),DEBIT PURCHASE 1226 7606&@#KING SOOPERS #0 PARKER CO US,,-17.89,,Shared,,,,false,264432057411152669
+2026-12-28,Citi,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL CITI CARD ONLINE PAYMENT,,-1.84,,Shared,,,,false,264432057411152668
 2026-12-28,Walmart,Shopping,Apple Card,Walmart Supercenter,,-62.49,,Shared,,,,true,264386630718565237
 2026-12-27,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.28,,Shared,,,,false,264386630523530085
 2026-12-27,Google,Miscellaneous,Apple Card,Google,,-28.34,,Shared,,,,false,264304623474944814
