@@ -1,8 +1,10 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
-2026-12-27,Google,Miscellaneous,Apple Card,Google,,-28.34,,Shared,,,,true,264304623474944814
+2026-12-28,Walmart,Shopping,Apple Card,Walmart Supercenter,,-62.49,,Shared,,,,true,264386630718565237
+2026-12-27,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.28,,Shared,,,,false,264386630523530085
+2026-12-27,Google,Miscellaneous,Apple Card,Google,,-28.34,,Shared,,,,false,264304623474944814
 2026-12-26,Desi Mandi,Groceries,CASHBACK DEBIT (...3359),DEBIT PURCHASE 1226 8352&@#DESI MANDI PARKER CO US,,-61.49,,Shared,,,,false,264296271589124164
-2026-12-26,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-4.60,,Shared,,,,true,264272522483575615
-2026-12-26,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-94.32,,Shared,,,,true,264272522483575614
+2026-12-26,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-4.60,,Shared,,,,false,264272522483575615
+2026-12-26,Konark Grocers,Groceries,Apple Card,Konark Grocers,,-94.32,,Shared,,,,false,264272522483575614
 2026-12-26,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.28,,Shared,,,,false,264210542469032217
 2026-12-25,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.74,,Shared,,,,false,264210542469032220
 2026-12-25,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,1.75,,Shared,,,,false,264210542469032219
