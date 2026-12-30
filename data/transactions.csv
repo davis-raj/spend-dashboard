@@ -1,10 +1,16 @@
 Date,Merchant,Category,Account,Original Statement,Notes,Amount,Tags,Owner,Reviewed,Reviewed At,Reviewed By,Pending,Id
-2026-12-30,Ikea,Furniture & Housewares,Apple Card,IKEA,,-315.94,,Shared,,,,true,264571369462147723
-2026-12-30,Ikea Restaurant,Restaurants & Bars,Apple Card,IKEA Restaurant,,-29.84,,Shared,,,,true,264571369462147722
-2026-12-28,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fu,,-45.71,,Shared,,,,true,264468523894941885
-2026-12-28,State Farm,Insurance,Apple Card,State Farm Insurance,,-376.14,,Shared,,,,true,264468523894941884
+2026-12-30,Taaza Mart,Groceries,Apple Card,Taaza Mart,,-35.97,,Shared,,,,true,264615164384880961
+2026-12-30,Five Below,Shopping,Apple Card,Five Below,,-29.16,,Shared,,,,true,264615164384880960
+2026-12-30,Capital One,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL CAPITAL ONE ONLINE PMT,,-210.26,,Shared,,,,false,264613034911574561
+2026-12-30,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,3.76,,Shared,,,,false,264610224771935126
+2026-12-30,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,6.32,,Shared,,,,false,264610224771935125
+2026-12-30,"Apple Card, Cash, and Savings",Other Income,Apple Cash,Deposit,,0.91,,Shared,,,,false,264610224771935124
+2026-12-30,Ikea,Furniture & Housewares,Apple Card,IKEA,,-315.94,,Shared,,,,false,264571369462147723
+2026-12-30,Ikea Restaurant,Restaurants & Bars,Apple Card,IKEA Restaurant,,-29.84,,Shared,,,,false,264571369462147722
+2026-12-28,Phillips 66,Gas,Apple Card,Phillips 66 S&s Fuels,,-45.71,,Shared,,,,false,264468523894941885
+2026-12-28,State Farm,Insurance,Apple Card,State Farm Insurance,,-376.14,,Shared,,,,false,264468523894941884
 2026-12-28,Dunkin',Coffee Shops,Apple Card,Dunkin',,-10.79,,Shared,,,,false,264468523894941883
-2026-12-28,Chick-fil-A,Restaurants & Bars,Apple Card,Chick-fil-A,,-29.67,,Shared,,,,true,264468523894941882
+2026-12-28,Chick-fil-A,Restaurants & Bars,Apple Card,Chick-fil-A,,-29.67,,Shared,,,,false,264468523894941882
 2026-12-28,King Soopers,Groceries,CASHBACK DEBIT (...3359),DEBIT PURCHASE 1226 7606&@#KING SOOPERS #0 PARKER CO US,,-17.89,,Shared,,,,false,264432057411152669
 2026-12-28,Citi,Credit Card Payment,CASHBACK DEBIT (...3359),ACH WITHDRAWAL CITI CARD ONLINE PAYMENT,,-1.84,,Shared,,,,false,264432057411152668
 2026-12-28,Walmart,Shopping,Apple Card,Walmart Supercenter,,-62.49,,Shared,,,,false,264386630718565237
